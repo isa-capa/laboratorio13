@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LAB-13 / Bootstrap Components</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Tu JavaScript -->
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <!-- Tarea 5: Barra de navegación -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-semibold" href="#">LAB-13</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <!-- Inicio -->
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <!-- Link a index2 -->
+            <a class="nav-link" href="index2.html">index2</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+
+    <header class="mb-4">
+      <h1 class="h3 mb-1">Laboratorio 13</h1>
+      <p class="text-body-secondary mb-0">Uso de Componentes Bootstrap</p>
+    </header>
+
+    <!-- Tarea 2: Alertas dinámicas -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5">Tarea 2: Alerta dinámica</h2>
+        <p class="text-body-secondary mb-3">
+          Haz clic en el botón para mostrar una alerta descartable.
+        </p>
+
+        <!-- Contenedor para la alerta -->
+        <div id="alertPlaceholder"></div>
+
+        <!-- Botón requerido -->
+        <button id="btnAlerta" class="btn btn-primary">
+          El Botón
+        </button>
+      </div>
+    </section>
+
+    <!-- Tarea 3: Grid y layout -->
+    <section class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="h5">Tarea 3: grid con Bootstrap</h2>
+        <p class="text-body-secondary">
+          Primera fila dividida en 3 columnas (2 / 8 / 2) y una segunda fila con pie de página.
+        </p>
+
+        <!-- Contenedor + Flexbox -->
+        <div class="container px-0">
+          <div class="d-flex flex-column gap-3">
+
+            <!-- Fila 1 -->
+            <div class="row g-3 align-items-stretch">
+              <div class="col-12 col-md-2">
+                <div class="box h-100">lado izquierdo</div>
+              </div>
+
+              <div class="col-12 col-md-8">
+                <div class="box h-100">centro</div>
+              </div>
+
+              <div class="col-12 col-md-2">
+                <div class="box h-100">lado derecho</div>
+              </div>
+            </div>
+
+            <!-- Fila 2 -->
+            <div class="row">
+              <div class="col-12">
+                <div class="footer-box">Pie de página</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Tarea 4: Formulario -->
+    <section class="card shadow-sm">
+      <div class="card-body">
+        <h2 class="h5">Tarea 4: Formulario</h2>
+
+        <form>
+          <div class="mb-3">
+            <label for="emailInput" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="emailInput" placeholder="nombre@correo.com" required>
+          </div>
+
+          <div class="mb-3">
+            <label for="textArea" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="textArea" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-success">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
